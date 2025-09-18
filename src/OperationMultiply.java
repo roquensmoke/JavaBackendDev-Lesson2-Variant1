@@ -1,0 +1,13 @@
+public class OperationMultiply extends AbstractOperation
+{
+    public OperationMultiply()
+    {
+        this.enumOperation = MathExpressionOperationEnum.MULTIPLY;
+    }
+
+    @Override
+    public Double execute(Double operand1, Double operand2)
+    {
+        return operand1 * operand2;
+    }
+}
